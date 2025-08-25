@@ -1,1 +1,0 @@
-# hearth_chat_proxy
